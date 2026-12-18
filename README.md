@@ -1,1 +1,3 @@
-# 20210023063-max-CSCC20_Finals
+John Ray Reposar
+Hans paulo famas 
+CSCC 20 
